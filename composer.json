@@ -1,55 +1,61 @@
 {
-    "name": "dreamfactory/df-graphql",
-    "description": "GraphQL for DreamFactory",
-    "keywords": ["dreamfactory", "laravel", "graphql", "react"],
-    "authors": [
-        {
-            "name": "Lee Hicks",
-            "email": "leehicks@dreamfactory.com"
-        }
-    ],
-    "support":     {
-        "email":  "dspsupport@dreamfactory.com",
-        "source": "https://github.com/dreamfactorysoftware/df-graphql",
-        "issues": "https://github.com/dreamfactorysoftware/df-graphql/issues",
-        "wiki":   "https://wiki.dreamfactory.com"
-    },
-    "license": "MIT",
-    "type": "project",
-    "minimum-stability": "dev",
-    "prefer-stable":     true,
-    "require": {
-        "dreamfactory/df-core": "~1.0",
-        "illuminate/support": "^9.0",
-        "webonyx/graphql-php": "~14.11.3"
-    },
-    "require-dev": {
-        "orchestra/testbench": "^3.0",
-        "fzaninotto/faker": "~1.4",
-        "mockery/mockery": "^1.3",
-        "phpunit/phpunit": "^8.5"
-    },
-    "autoload": {
-        "psr-4": {
-            "DreamFactory\\Core\\GraphQL\\": "src/"
-        }
-    },
-    "autoload-dev": {
-        "classmap": [
-            "tests/"
-        ]
-    },
-    "extra": {
-        "branch-alias": {
-            "dev-develop": "0.1.x-dev"
-        },
-        "laravel": {
-            "providers": [
-                "DreamFactory\\Core\\GraphQL\\ServiceProvider"
-            ],
-            "aliases": {
-                "GraphQL": "DreamFactory\\Core\\GraphQL\\Facades\\GraphQL"
-            }
-        }
+  "name": "dreamfactory/df-graphql",
+  "description": "GraphQL for DreamFactory",
+  "keywords": [
+    "dreamfactory",
+    "laravel",
+    "graphql",
+    "react"
+  ],
+  "authors": [
+    {
+      "name": "Lee Hicks",
+      "email": "leehicks@dreamfactory.com"
     }
+  ],
+  "support": {
+    "email": "dspsupport@dreamfactory.com",
+    "source": "https://github.com/dreamfactorysoftware/df-graphql",
+    "issues": "https://github.com/dreamfactorysoftware/df-graphql/issues",
+    "wiki": "https://wiki.dreamfactory.com"
+  },
+  "license": "MIT",
+  "type": "project",
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "require": {
+    "php": "^8.2",
+    "dreamfactory/df-core": "~1.0",
+    "illuminate/support": "^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0",
+    "webonyx/graphql-php": "~14.11.3"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^7.0 || ^8.0 || ^9.0 || ^10.0 || ^11.0",
+    "fakerphp/faker": "^1.23",
+    "mockery/mockery": "^1.6",
+    "phpunit/phpunit": "^9.0 || ^10.5 || ^11.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "DreamFactory\\Core\\GraphQL\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "classmap": [
+      "tests/"
+    ]
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-develop": "0.1.x-dev"
+    },
+    "laravel": {
+      "providers": [
+        "DreamFactory\\Core\\GraphQL\\ServiceProvider"
+      ],
+      "aliases": {
+        "GraphQL": "DreamFactory\\Core\\GraphQL\\Facades\\GraphQL"
+      }
+    }
+  }
 }
